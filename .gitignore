@@ -1,0 +1,43 @@
+# Environment
+.env
+.env.local
+.env.production
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+*.log
+
+# ML Models
+backend/models/*.joblib
+backend/models/*.pkl
+backend/models/scorer_meta.json
+
+# Logs
+backend/logs/
+
+# Node
+node_modules/
+frontend/.next/
+frontend/out/
+
+# Docker
+postgres_data/
+redis_data/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
